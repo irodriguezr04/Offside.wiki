@@ -19,7 +19,7 @@ Esta aplicación permite analizar jugadas de fútbol para ayudar a determinar si
 | `state.py` | Manejo del estado global de la app |
 | `video_io.py` | Carga y guardado de vídeos y frames |
 
-## Instalación
+## 🚀 Instalación
 
 Sigue estos pasos para instalar y ejecutar el proyecto **Offside**.
 
