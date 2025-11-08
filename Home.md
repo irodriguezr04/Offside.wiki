@@ -39,6 +39,7 @@ pip install -r requirements.txt
 
 ### 3️⃣ Ejecutar la aplicación
 ```bash
+cd src
 python app.py
 ```
 
