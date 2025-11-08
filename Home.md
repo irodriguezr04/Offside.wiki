@@ -60,3 +60,44 @@ python app.py
 | Salir | `Q` |
 
 💡 Consejo: activa el modo de arrastre después de definir la línea de referencia para ajustar las líneas con precisión.
+
+## 🧠 Cómo usar las herramientas principales
+
+### 🟥 1. Rectificación (Homografía)
+
+La rectificación corrige la perspectiva para que las líneas del campo parezcan paralelas desde una vista cenital.
+
+1. Pulsa **Rectificar (H)** o presiona `H`.  
+2. Haz **4 clics** sobre la imagen en este orden: **Top-Left → Top-Right → Bottom-Right → Bottom-Left**.  
+   Selecciona un rectángulo real del campo (por ejemplo, las 4 esquinas del área o una zona rectangular del césped).  
+3. Cuando se calcule correctamente la homografía, aparecerá un mensaje de confirmación.  
+4. Desde este momento, las mediciones y líneas se basan en la vista rectificada.  
+5. Para desactivar la rectificación, usa **Borrar (B)**, que también limpia la homografía.
+
+📏 **Consejo:** si las líneas del campo del vídeo no son perfectamente paralelas, la rectificación ayuda a eliminar ese error visual.
+
+---
+
+### 🟩 2. Línea de Referencia
+
+La línea de referencia define la **dirección base** de las líneas paralelas que determinan la posición del jugador.
+
+1. Pulsa **Línea de Referencia (R)** o presiona `R`.  
+2. Haz **dos clics** sobre el campo para marcar los extremos de la línea de referencia (por ejemplo, la línea del área o el último defensor).  
+3. Esa línea se usará como guía para dibujar las líneas de ataque y defensa.  
+4. Una vez marcada, puedes seguir con el modo de **arrastre** para ajustar las líneas paralelas.
+
+💡 **Consejo:** elige una línea clara del campo (horizontal respecto a la portería) para mejorar la precisión visual.
+
+---
+
+### 🟦 3. Arrastre de Líneas
+
+Permite mover las líneas paralelas para ajustar la posición del jugador y el defensor.
+
+1. Pulsa **Arrastre de Líneas (L)** o presiona `L`.  
+2. Haz clic y arrastra con el ratón las líneas mostradas en pantalla.
+3. La aplicación mostrará automáticamente si el atacante está **OFFSIDE** o **ON-SIDE** según la posición relativa.  
+4. Puedes reajustarlas tantas veces como quieras o redefinir la línea de referencia si cambias de jugada.
+
+💡 **Tip:** tras activar la **rectificación**, las líneas se moverán en un plano corregido, evitando errores de perspectiva.
