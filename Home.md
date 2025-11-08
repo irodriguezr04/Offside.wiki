@@ -2,22 +2,23 @@
 
 Bienvenido a la wiki del proyecto **Offside**.
 
-Esta aplicación permite analizar jugadas de fútbol para ayudar a determinar si un jugador está en posición adelantada (*offside*).
+Esta aplicación permite analizar jugadas de fútbol para ayudar a determinar si un jugador está en posición adelantada (*offside*). 
 
 ## 🔍 Qué hace
-- Carga un vídeo
+- Carga un vídeo (MP4, AVI, MOV, etc.)
+- **Rectifica la imagen** (homografía) para transformar a vista cenital del campo
 - Permite definir una línea de referencia
 - Dibuja líneas paralelas y proyecta distancias
-- Muestra si un jugador está *offside* o *on-side*
+- Muestra claramente si un jugador está *OFFSIDE* o *ON-SIDE*
 
 ## 📁 Archivos principales
 | Archivo | Descripción |
 |----------|-------------|
-| `app.py` | Interfaz principal con Tkinter |
+| `app.py` | Interfaz principal con Tkinter (botones, eventos y flujo general) |
 | `draw.py` | Dibujo de líneas y overlays |
 | `geometry.py` | Funciones matemáticas (ángulos, proyecciones, distancias) |
-| `state.py` | Manejo del estado global de la app |
-| `video_io.py` | Carga y guardado de vídeos y frames |
+| `state.py` | Manejo del estado global |
+| `video_io.py` | Carga/guardado de vídeos y utilidades de homografía |
 
 ## 🚀 Instalación
 
@@ -44,12 +45,13 @@ python app.py
 ## 🎮 Controles y Atajos
 | Acción | Tecla / Botón |
 |--------|----------------|
-| Cargar vídeo | Botón **Cargar vídeo** |
-| Definir línea de referencia | `R` o botón **Línea de referencia** |
-| Activar arrastre de líneas | `L` o botón **Arrastre de Líneas** |
-| Cambiar lado del gol | `C` |
-| Guardar frame | `G` |
-| Borrar todo | `B` |
+| Cargar vídeo | Botón `Cargar vídeo` |
+| Rectificar (homografía) | `H` o botón `Rectificar` |
+| Definir línea de referencia | `R` o botón `Línea de referencia` |
+| Activar arrastre de líneas | `L` o botón `Arrastre de Líneas` |
+| Cambiar lado del gol | `C` o botón `Cambiar Lado` |
+| Guardar frame | `G` o botón `Guardar Frame` |
+| Borrar todo | `B` o botón `Borrar` |
 | Avanzar 1 frame | `D` |
 | Retroceder 1 frame | `A` |
 | Avanzar 10 frames | `W` |
