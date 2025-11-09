@@ -6,7 +6,7 @@ Esta aplicación permite analizar jugadas de fútbol para ayudar a determinar si
 
 ## 🔍 Qué hace
 - Carga un vídeo (MP4, AVI, MOV, etc.)
-- **Rectifica la imagen** (homografía) para transformar a vista cenital del campo
+- Rectifica la imagen (homografía) para transformar a vista cenital del campo
 - Permite definir una línea de referencia
 - Dibuja líneas paralelas y proyecta distancias
 - Muestra claramente si un jugador está *OFFSIDE* o *ON-SIDE*
@@ -14,11 +14,11 @@ Esta aplicación permite analizar jugadas de fútbol para ayudar a determinar si
 ## 📁 Archivos principales
 | Archivo | Descripción |
 |----------|-------------|
-| `app.py` | Interfaz principal con Tkinter (botones, eventos y flujo general) |
-| `draw.py` | Dibujo de líneas y overlays |
-| `geometry.py` | Funciones matemáticas (ángulos, proyecciones, distancias) |
-| `state.py` | Manejo del estado global |
-| `video_io.py` | Carga/guardado de vídeos y utilidades de homografía |
+| `app.py` | Interfaz gráfica y control general (Tkinter) |
+| `draw.py` | Dibujo de líneas, overlays y HUD |
+| `geometry.py` | Cálculos geométricos (ángulos, proyecciones, distancias) |
+| `state.py` | Estado global de la aplicación |
+| `video_io.py` | Carga de vídeos y guardado de frames |
 
 ## 🚀 Instalación
 
